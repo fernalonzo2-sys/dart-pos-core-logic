@@ -1,0 +1,18 @@
+[
+    {
+        "nombre":"ComboDuoGrande",
+        "usd":12.5
+    },
+    {
+        "nombre":"ComboDuoMediano",
+        "usd":10.5
+    },
+    {
+        "nombre":"ComboIndividual",
+        "usd":5
+    },
+    {
+        "nombre":"ComboPop",
+        "usd":4.75
+    }
+]
